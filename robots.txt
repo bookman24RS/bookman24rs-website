@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bookman24rs.github.io/bookman24rs-website/sitemap.xml
